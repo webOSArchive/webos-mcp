@@ -75,8 +75,8 @@ onSuccess: function(response) {
 }
 ```
 
-### `child.kill()` from a jailed service doesn't deliver every signal
-Seen on a TouchPad Go: in a JS service, `ChildProcess.kill('SIGSTOP')` worked, but `kill('SIGCONT')` and `kill('SIGKILL')` silently did nothing, so processes you thought you had killed kept running. Signal through the shell instead: `cp.spawn('/bin/sh', ['-c', 'kill -CONT ' + pid + '; kill -9 ' + pid])`. See `audio-playback.md`.
+### `child.kill()` only delivers the first signal
+In Node 0.4, `ChildProcess.kill()` works once per child: after the first signal it silently ignores the rest. `kill('SIGSTOP')` followed by `kill('SIGCONT')` or `kill('SIGKILL')` leaves the process stopped. Use `process.kill(pid, signal)`, or `kill` through `/bin/sh`. See `audio-playback.md`.
 
 ### Service Not Found Errors
 If a Luna service call fails with "service not found" or "unknown method":
