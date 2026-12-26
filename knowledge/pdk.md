@@ -11,7 +11,7 @@ The PDK allows native C/C++ Linux apps to run on webOS devices. PDK apps are com
 - **Device**: HP TouchPad (2011)
 - **OS**: webOS 3.0.5, Linux kernel 2.6.35
 - **CPU**: Qualcomm Snapdragon APQ8060, dual-core ARM Cortex-A8
-- **Screen**: 1024×768 IPS, landscape orientation
+- **Screen**: 1024×768 IPS, landscape orientation (the OS never turns a full-screen PDK app; to follow the device, see `webos://knowledge/tablet-orientation`)
 - **SDK**: HP webOS PDK — provides SDL 1.2, SDL_mixer, and libpdl
 
 > **On webOS CE 3.1.0:** the PDK runtime (SDL 1.2, PDL, GLES) is the stock 3.0.5 one, and the kernel is UberKernel 3.0.5-93 (still 2.6.35), so this page applies unchanged. `/etc/palm-build-info`, which the jail copies in, reads `webOS CE 3.1.0`, so don't string-match `HP webOS 3.0.5`.

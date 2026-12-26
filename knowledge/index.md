@@ -42,6 +42,7 @@ This directory contains curated reference files for Palm/HP webOS development (w
 | [synergy-music-connectors.md](synergy-music-connectors.md) | Streaming music providers (Spotify, Apple Music, Deezer, Tidal, Qobuz, YouTube, …) as "Music" account types for the Music+Spotify app, backed by a localhost Go daemon |
 | [system-features.md](system-features.md) | System feature overview: Exhibition mode, URL handlers, and other platform capabilities |
 | [system-internals.md](system-internals.md) | Below-the-SDK plumbing — encrypted `/var/db`, mountcrypt/NDUID dependency, boot event graph, jail `/proc`, debug-info-rich binaries, binary patching tricks |
+| [tablet-orientation.md](tablet-orientation.md) | Rotation on the TouchPad (Topaz) vs TouchPad Go (Opal): sensor offsets, landscape locks, telling them apart (PDK and Enyo/web) |
 | [tls-and-networking.md](tls-and-networking.md) | TLS and networking: native TLS 1.3 on the TouchPad and webOS 2.2.4 phones via the community OpenSSL updates, plus workarounds for the stock 2009-era TLS stack on other devices |
 | [touch-and-gestures.md](touch-and-gestures.md) | Touch events, standard gestures, pinch-zoom, and orientation on the TouchPad (Enyo) |
 | [touch2share.md](touch2share.md) | Touch2Share — tapping two devices together to share a URL via the Seamless Transitions service |

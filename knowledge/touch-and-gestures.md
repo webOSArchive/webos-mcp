@@ -146,12 +146,13 @@ Detect device rotation via `ApplicationEvents` (see `application-events.md`):
 { kind: "ApplicationEvents", onWindowRotated: "orientationChanged" }
 
 orientationChanged: function(inSender) {
-    var orientation = window.orientation; // 0, 90, -90, 180
-    this.adjustLayout(orientation);
+    // Use the window's shape, not window.orientation: the tablets' natural way up differs
+    var landscape = window.innerWidth > window.innerHeight;
+    this.adjustLayout(landscape);
 }
 ```
 
-The TouchPad supports landscape and portrait. The OS rotates the viewport automatically; most apps just need to reflow layout.
+The TouchPad supports landscape and portrait. The OS rotates the viewport automatically; most apps just need to reflow layout. Apps that lock their orientation, and PDK apps, must handle the TouchPad and TouchPad Go differently: see `tablet-orientation.md`.
 
 ---
 
