@@ -106,6 +106,7 @@ All files in `knowledge/` are auto-discovered and served as `webos://knowledge/<
 | `webos://knowledge/enyo` | Enyo 1 framework — kinds, published properties, events (TouchPad) |
 | `webos://knowledge/enyo2` | Enyo 2.x — cross-platform build, Cordova, LuneOS, Android |
 | `webos://knowledge/pdk` | Native C/C++ PDK apps — toolchain, SDL, packaging, jail |
+| `webos://knowledge/tablet-orientation` | Rotation on the TouchPad (Topaz) vs TouchPad Go (Opal) — sensor offsets, landscape locks (PDK and Enyo/web) |
 
 ### Design & UX
 

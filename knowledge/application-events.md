@@ -22,8 +22,8 @@ components: [
 ],
 
 handleRotation: function(inSender) {
-    // window.orientation: 0 (portrait), 90, -90, 180
-    var landscape = (Math.abs(window.orientation) === 90);
+    // Safer than window.orientation: the tablets' natural way up differs (see tablet-orientation.md)
+    var landscape = window.innerWidth > window.innerHeight;
     this.adjustLayout(landscape);
 },
 
